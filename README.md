@@ -7,7 +7,6 @@ seaborn, Plotly.
 [![CI](https://github.com/AnnaDenis23/pandas-sql-viz-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/AnnaDenis23/pandas-sql-viz-portfolio/actions/workflows/ci.yml)
 [![Pages](https://github.com/AnnaDenis23/pandas-sql-viz-portfolio/actions/workflows/pages.yml/badge.svg)](https://github.com/AnnaDenis23/pandas-sql-viz-portfolio/actions/workflows/pages.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-2E5AAC)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2E5AAC)](LICENSE)
 
 **[Live demo →](https://annadenis23.github.io/pandas-sql-viz-portfolio/)**
 (интерактивный дашборд и ключевые графики; публикуется из `reports/` через GitHub Pages)
@@ -173,4 +172,4 @@ Run it with `python scripts/bootstrap.py`, or `make install && make run`.
 
 ## Лицензия
 
-Код — MIT ([LICENSE](LICENSE)). Датасет — учебный лог курса, см. `data/README.md`.
+Датасет — учебный лог курса, см. `data/README.md`.
